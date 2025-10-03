@@ -1,0 +1,120 @@
+[2025-04-26 09:06:26] POST Request Received: Array
+(
+    [full_name] => Bhikaji Gawas
+    [enrollment_number] => 2201170205
+    [contact_number] => 9359260391
+    [year_of_study] => Third Year
+    [gender] => Boy
+    [branch] => Computer
+    [game] => Cricket
+)
+
+[2025-04-26 09:06:26] Successful Registration: 2201170205
+[2025-04-26 09:14:16] POST Request Received: Array
+(
+    [full_name] => Kaustubh Raut
+    [enrollment_number] => 2201170129
+    [contact_number] => 7823086145
+    [year_of_study] => Third Year
+    [gender] => Boy
+    [branch] => Computer
+    [game] => Carrom
+)
+
+[2025-04-26 09:14:16] Registration Error: Duplicate enrollment number
+[2025-04-26 09:14:22] POST Request Received: Array
+(
+    [full_name] => Kaustubh Raut
+    [enrollment_number] => 2201170129
+    [contact_number] => 7823086145
+    [year_of_study] => Third Year
+    [gender] => Boy
+    [branch] => Computer
+    [game] => Carrom
+)
+
+[2025-04-26 09:14:22] Registration Error: Duplicate enrollment number
+[2025-04-26 09:30:48] POST Request Received: Array
+(
+    [full_name] => Kaustubh Raut
+    [enrollment_number] => 2201170129
+    [contact_number] => 7823086145
+    [year_of_study] => Third Year
+    [gender] => Boy
+    [branch] => Electrical
+    [game] => Badminton
+)
+
+[2025-04-26 09:30:48] Registration Error: Duplicate enrollment number
+[2025-06-05 15:22:03] POST Request Received: Array
+(
+    [full_name] => Vyankoji patil
+    [enrollment_number] => 2201170200
+    [contact_number] => 7757954209
+    [year_of_study] => Third Year
+    [gender] => Boy
+    [branch] => Computer
+    [game] => Carrom
+)
+
+[2025-06-05 15:22:03] Successful Registration: 2201170200
+[2025-06-05 15:22:29] POST Request Received: Array
+(
+    [full_name] => Vyankoji patil
+    [enrollment_number] => 2201170200
+    [contact_number] => 7757954209
+    [year_of_study] => Third Year
+    [gender] => Boy
+    [branch] => Computer
+    [game] => Cricket
+)
+
+[2025-06-05 15:22:29] Registration Error: Duplicate enrollment number
+[2025-06-05 15:27:23] POST Request Received: Array
+(
+    [full_name] => Vyankoji patil
+    [enrollment_number] => 2201170200
+    [contact_number] => 7757954209
+    [year_of_study] => Second Year
+    [gender] => Girl
+    [branch] => Computer
+    [game] => Cricket
+)
+
+[2025-06-05 15:27:23] Registration Error: Duplicate enrollment number
+[2025-06-05 15:27:33] POST Request Received: Array
+(
+    [full_name] => Vyankoji patil
+    [enrollment_number] => 2201170200
+    [contact_number] => 7757954209
+    [year_of_study] => Third Year
+    [gender] => Girl
+    [branch] => Computer
+    [game] => Cricket
+)
+
+[2025-06-05 15:27:33] Registration Error: Duplicate enrollment number
+[2025-06-06 15:12:46] POST Request Received: Array
+(
+    [full_name] => Anjali patil
+    [enrollment_number] => 2201170201
+    [contact_number] => 7769048076
+    [year_of_study] => Third Year
+    [gender] => Girl
+    [branch] => Computer
+    [game] => Chess
+)
+
+[2025-06-06 15:12:46] Successful Registration: 2201170201
+[2025-06-06 15:13:13] POST Request Received: Array
+(
+    [full_name] => Anjali patil
+    [enrollment_number] => 2201170201
+    [contact_number] => 7769048076
+    [year_of_study] => Third Year
+    [gender] => Girl
+    [branch] => Computer
+    [game] => Carrom
+)
+
+[2025-06-06 15:13:13] Registration Error: Duplicate enrollment number
